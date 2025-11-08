@@ -1,0 +1,185 @@
+.contacto-seccion {
+  background-color: #f5f5f5;
+  padding: 80px 10%;
+  min-height: 70vh;
+}
+
+.contacto-contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+}
+
+.contacto-formulario {
+  background: white;
+  padding: 40px;
+}
+
+.contacto-titulo {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.contacto-descripcion {
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.mensaje-exito {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  display: none;
+  font-size: 0.95em;
+}
+
+
+.form-grupo {
+  margin-bottom: 20px;
+}
+
+.form-grupo label {
+  display: block;
+  font-size: 0.9em;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 0;
+  font-size: 0.95em;
+  font-family: Arial, sans-serif;
+  transition: border-color 0.3s ease;
+  background-color: #fafafa;
+}
+
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+  outline: none;
+  border-color: #c49b63;
+  background-color: white;
+}
+
+.form-grupo textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.mensaje-error {
+  color: #dc3545;
+  font-size: 0.85em;
+  margin-top: 5px;
+  display: none;
+}
+
+.btn-enviar {
+  background-color: #c49b63;
+  color: white;
+  padding: 12px 40px;
+  border: none;
+  font-size: 0.95em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-enviar:hover {
+  background-color: #b08850;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn-enviar:active {
+  transform: translateY(0);
+}
+
+.btn-enviar:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.contacto-redes {
+  background: white;
+  padding: 40px 30px;
+  text-align: center;
+  height: fit-content;
+}
+
+.redes-titulo {
+  font-size: 1.3em;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Iconos de redes */
+.redes-iconos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.icono-red {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: #333;
+  color: white;
+  font-size: 1.8em;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.icono-red:hover {
+  background-color: #c49b63;
+  transform: scale(1.1);
+}
+
+@media (max-width: 992px) {
+  .contacto-contenedor {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contacto-formulario,
+  .contacto-redes {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contacto-seccion {
+    padding: 40px 5%;
+  }
+
+  .contacto-titulo {
+    font-size: 1.4em;
+  }
+
+  .btn-enviar {
+    width: 100%;
+  }
+}

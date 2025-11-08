@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Café</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <a href="index.html">
+      <img src="imagenes/cafe.png" alt="Logo Tienda de Café">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="nuestroMenu.html">Nuestro café</a></li>
+        <li><a href="tutoriales.html">Tutoriales</a></li>
+        <li><a href="locales.html">Locales</a></li>
+        <li><a href="nuestroMenu.html">Nuestro menú</a></li>
+        <li><a href="trabajaNosotros.html">Trabajá con nosotros</a></li>
+        <li><a href="franquicias.html">Franquicias</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Presentación -->
+    <section class="presentacion">
+      <h1>Tu café preferido <br><strong>SIEMPRE CERCA</strong></h1>
+      <p>Bienvenido a nuestra tienda de café. Disfrutá de un buen aroma desde cualquier lugar</p>
+    </section>
+
+<!-- Temporizador de Oferta Especial -->
+<section class="oferta-especial">
+  
+  <div class="linea-decorativa"></div>
+
+  <p class="oferta-subtitulo">Oferta Exclusiva</p>
+  
+  <h2 class="oferta-titulo">Promoción Limitada</h2>
+  
+  <p class="oferta-descripcion">20% de descuento en toda nuestra selección</p>
+  
+  <!-- Contenedor del temporizador -->
+  <div class="timer-container">
+    
+    <!-- Timer -->
+    <div id="ofertaTimer" class="timer-display">9</div>
+    
+    <p class="timer-label">Segundos Restantes</p>
+    
+    <!-- Barra de progreso-->
+    <div class="progress-container">
+      <div id="ofertaProgress" class="progress-bar"></div>
+    </div>
+    
+    <div id="ofertaMessage" class="timer-message">
+      Haga clic para activar la promoción
+    </div>
+
+    <div class="timer-buttons">
+      <button onclick="iniciarOferta()" class="btn-iniciar">Iniciar</button>
+      <button onclick="detenerOferta()" class="btn-pausar">Pausar</button>
+    </div>
+  </div>
+  
+  <div class="linea-decorativa"></div>
+</section>
+
+     <h2>Nuestros cafés</h2>
+    <section class="productos">
+      
+      <article class="producto">
+        <img src="imagenes/cafe brasi 1.jpg" alt="Café Brasil" class="img-normal">
+        <img src="imagenes/cafebrasil 2.jpg" alt="Café Brasil" class="img-hover">
+        <h3>Café Brasil</h3>
+        
+      </article>
+      <article class="producto">
+        <img src="imagenes/cafe barista 1.jpg" alt="Café Barista" class="img-normal">
+        <img src="imagenes/cafe barista 2.jpg" alt="Cafe Barista" class="img-hover">
+        <h3>Café Barista</h3>
+
+      </article>
+      <article class="producto">
+        <img src="imagenes/cafe minka 1.jpg" alt="Café Minka" class="img-normal">
+        <img src="imagenes/cafe minka 2.jpg" alt="Cafe Minka" class="img-hover">
+        <h3>Café Minka</h3>
+      </article>
+    
+      
+      <article class="producto">
+        <img src="imagenes/cafe colombia 1.jpg" alt="Café Colombia"class="img-normal">
+        <img src="imagenes/cafe colombia 2.jpg" alt="Cafe Colombia" class="img-hover">
+        <h3>Café Colombia</h3>
+      </article>
+     
+      <article class="producto">
+        <img src="imagenes/cafe scegliere 1.jpg" alt="Café Scegliere"class="img-normal">
+        <img src="imagenes/cafe scegliere 2.jpg" alt="Cafe Scegliere" class="img-hover">
+        <h3>Café Scegliere</h3>
+      </article>
+  
+       <article class="producto">
+        <img src="imagenes/cafe descafeinado 1.jpg" alt="Café Descafeinado"class="img-normal">
+        <img src="imagenes/cafe descafeinado 2.jpg" alt="Cafe Descafeinado" class="img-hover">
+        <h3>Café Descafeinado</h3>
+      </article>
+    
+      <article class="producto">
+        <img src="imagenes/capsulas barista 1.jpg" alt="Cápsulas de Café Barista"class="img-normal">
+        <img src="imagenes/capsulas barista 2.jpg" alt="Cápsulas de Café Barista" class="img-hover">
+        <h3>Cápsulas de Café Barista</h3>
+      </article>
+     
+      <article class="producto">
+        <img src="imagenes/capsulas scegliere 1.jpg" alt="Cápsulas de Café Scegliere"class="img-normal">
+        <img src="imagenes/cafe scegliere 2.jpg" alt="Cápsulas de Café Scegliere" class="img-hover">
+        <h3>Cápsulas de Café Scegliere</h3>
+      </article>
+      
+       <article class="producto">
+        <img src="imagenes/capsulas colombia 1.jpg" alt="Cápsulas de Café Colombia"class="img-normal">
+        <img src="imagenes/capsulas colombia 2.jpg" alt="Cápsulas de Café Colombia" class="img-hover">
+        <h3>Cápsulas de Café Colombia</h3>
+      </article>
+   
+       <article class="producto">
+        <img src="imagenes/capsulas minka 1.jpg" alt="Cápsulas de Café Minka"class="img-normal">
+        <img src="imagenes/capsulas minka 2.jpg" alt="Cápsulas de Café Minka" class="img-hover">
+        <h3>Cápsulas de Café Minka</h3>
+       </article>
+
+       
+    </section>
+
+    <!-- Bloques destacados -->
+    <section class="destacados">
+      <article class="bloque barista">
+        <div class="texto">
+          <p>Aprendé a hacer tu café como un experto</p>
+          <h2>Secretos del Barista</h2>
+          <a href="tutoriales.html" class="btn">Ver</a>
+        </div>
+      </article>
+
+      <article class="platos">
+        <div class="texto">
+          <p>Conocé todo lo que podés encontrar en nuestros locales</p>
+          <h2>Nuestros Platos</h2>
+          <a href="nuestroMenu.html" class="btn">Ver</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="nuestroCafe">
+  <h3>NUESTRO CAFÉ</h3>
+  <h2>¿CUÁL VAS A ELEGIR HOY?</h2>
+
+  <div class="contenedor">
+
+    <div class="columna izquierda">
+      <article>
+        <h4>BARISTA</h4>
+        <p>
+          Nuestro tradicional house blend, el hijo prodigio de la casa.
+          Granos provenientes de Brasil, nos permiten obtener este café pleno,
+          de cuerpo medio, sin acidez ni amargor. Si lo vas a tomar en tu casa,
+          te vas a sentir bien cerca de TIENDA.
+        </p>
+      </article>
+
+      <article>
+        <h4>SCEGLIERE</h4>
+        <p>
+          Una combinación única, lograda por la combinación de tres
+          varietales: Brasil Santos Mogiana, Colombia Supremo y Moka.
+          Un café de cuerpo medio, levemente acidulado y estructuralmente complejo.
+        </p>
+      </article>
+
+      <article>
+        <h4>MINKA</h4>
+        <p>
+          Este blend nos regala un café de gran cuerpo, con un sabor especiado.
+          Si sos amante del café intenso, te vas a enamorar de nuestro Minka.
+        </p>
+      </article>
+    </div>
+
+    <div class="imagen-central">
+      <img src="imagenes/cual vas a elegir.jpg" alt="Café servido con leche">
+    </div>
+
+    <div class="columna derecha">
+      <article>
+        <h4>COLOMBIA</h4>
+        <p>
+          Nuestro varietal clásico. Adentrate en las regiones colombianas con
+          este café de cuerpo suave, gusto frutado, aroma floral y una delicada acidez.
+        </p>
+      </article>
+
+      <article>
+        <h4>DESCAFEINADO</h4>
+        <p>
+          Si querés disfrutar un exquisito café, pero reducir tu dosis diaria
+          de cafeína, este es tu blend. Café originario de Colombia, suave,
+          de cuerpo medio y un aroma que te invita a probarlo.
+        </p>
+      </article>
+
+      <article>
+        <h4>BRASIL</h4>
+        <p>
+          Un café de cuerpo suave, y baja acidez hacen de BRASIL el ideal
+          para tus preparaciones de café filtrado.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer>
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h2>SIEMPRE HAY UN <br> <span>TIENDA CERCA TUYO</span></h2>
+    <p>Encontrá nuestra sucursal más cercana.</p>
+    <a href="#suscripcion" class="btn">INGRESAR</a>
+
+  </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-logo">
+        <h3>TIENDA<br><span>DE CAFÉ</span></h3>
+      </div>
+
+      <div class="footer-links">
+        <h4>CONTENIDOS</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html">Nuestro Café</a></li>
+          <li><a href="locales.html">Locales</a></li>
+          <li><a href="nuestroMenu.html">Nuestro menú</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>NECESITÁS AYUDA</h4>
+        <ul>
+          <li><a href="tutoriales.html">Tutoriales</a></li>
+          <li><a href="trabajaNosotros.html">Trabajá en TDC</a></li>
+          <li><a href="franquicias.html">Franquicias</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+     <div id="suscripcion" class="footer-form">
+  <h4>¡SUSCRIBITE PARA RECIBIR DESCUENTOS Y NOVEDADES EXCLUSIVAS!</h4>
+  <form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu email" required>
+    <button type="submit">SUSCRIBIRME</button>
+  </form>
+</div>
+
+
+    <div class="footer-social">
+      <p>CONECTATE CON NOSOTROS</p>
+      <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <p>&copy; 2025 Tienda de Café</p>
+  </footer>
+
+</body>
+</html>
